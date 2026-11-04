@@ -4,13 +4,15 @@ GPL fork of Honeypot for Contact Form 7 2.1.1 (Nocean), renamed Classic Honeypot
 
 **Published** on WordPress.org: https://wordpress.org/plugins/classic-honeypot-for-cf7/ (version 1.0.2, tested with WordPress 7.1.4 and Contact Form 7 6.2.4.1). Also released on GitHub. The SVN working copy is at `~/repos-svn/classic-honeypot-for-cf7`; Nilo makes the SVN commits, or asks Claude to commit with the command-line `svn`.
 
-**Environment:** since 2026-11-04 the project lives on bender (Mac mini M1, macOS), in `~/repos/classic-honeypot-for-cf7`. Playground works as before. The Windows Studio site and its MCP Adapter connection were not migrated: there is no Studio site on bender yet, so Plugin Check and the MCP Adapter need one to be created first.
+**Environment:** since 2026-11-04 the project lives on bender (Mac mini M1, macOS), in `~/repos/classic-honeypot-for-cf7`. Playground works as before. New Studio site at `/Volumes/Datos/scratch/classic-honeypot-for-cf7/classic-honeypot-for-cf7` (domain `classic-honeypot-for-cf7.local`, port 8881, PHP 8.3), with the plugin symlinked to the repo, Contact Form 7, the `honeypot-test` page and the MCP Adapter plugin. Claude Code's MCP connection to it is still to be added by Nilo (`claude mcp add`, local scope).
 
 **Status:** inactive. No work in progress; reopen for maintenance when WordPress or Contact Form 7 releases need checking, or a support request comes in.
 
 **Next step:** maintenance and support. For each new version: bump the version, `composer lint`, Plugin Check on the extracted zip, merge into `main`, GitHub release with the zip, then copy the `git archive` zip into SVN `trunk/`, `svn copy` it to `tags/<version>/` and give Nilo the commit message.
 
 ## Log
+
+- 2026-11-04: Studio site created on bender with the workflow script (`studio-site.mjs --sites-dir /Volumes/Datos/scratch/classic-honeypot-for-cf7`). The first `studio start` from the CLI asked for the macOS administrator password to add the domain to `/etc/hosts`; nobody accepted it and the site stayed offline. Nilo started it once from the Studio app (it asked him for the password and added the entry). After that, `studio start` from the CLI started it without any prompt. Smoke test on the site: human submission sent, honeypot filled flagged as spam, settings menu, settings page and tag generator OK. Playground also checked on bender with the same results. MCP Adapter plugin installed on the site.
 
 - 2026-11-04: Moved to bender (Mac mini M1): repo cloned again, Claude Code memory copied, `composer install` and `composer lint` OK, fresh SVN checkout at `~/repos-svn/classic-honeypot-for-cf7` (r3784217, tags 1.0.1 and 1.0.2). The pending Windows-only check of the Studio UAC prompt was dropped. No Studio site or MCP Adapter on bender yet.
 
