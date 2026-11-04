@@ -4,7 +4,7 @@ GPL fork of Honeypot for Contact Form 7 2.1.1 (Nocean), renamed Classic Honeypot
 
 **Published** on WordPress.org: https://wordpress.org/plugins/classic-honeypot-for-cf7/ (version 1.0.2, tested with WordPress 7.1.4 and Contact Form 7 6.2.4.1). Also released on GitHub. The SVN working copy is at `~/repos-svn/classic-honeypot-for-cf7`; Nilo makes the SVN commits, or asks Claude to commit with the command-line `svn`.
 
-**Environment:** since 2026-11-04 the project lives on bender (Mac mini M1, macOS), in `~/repos/classic-honeypot-for-cf7`. Playground works as before. New Studio site at `/Volumes/Datos/scratch/classic-honeypot-for-cf7/classic-honeypot-for-cf7` (domain `classic-honeypot-for-cf7.local`, port 8881, PHP 8.3), with the plugin symlinked to the repo, Contact Form 7, the `honeypot-test` page and the MCP Adapter plugin. Claude Code's MCP connection to it is still to be added by Nilo (`claude mcp add`, local scope).
+**Environment:** since 2026-11-04 the project lives on bender (Mac mini M1, macOS), in `~/repos/classic-honeypot-for-cf7`. Playground works as before. New Studio site at `/Volumes/Datos/scratch/classic-honeypot-for-cf7/classic-honeypot-for-cf7` (domain `classic-honeypot-for-cf7.local`, port 8881, PHP 8.3), with the plugin symlinked to the repo, Contact Form 7, the `honeypot-test` page and the MCP Adapter plugin. Claude Code connects to it through the `wordpress-studio` MCP server (STDIO via `studio wp mcp-adapter serve`, local scope), added by Nilo. The site is stopped when not in use.
 
 **Status:** inactive. No work in progress; reopen for maintenance when WordPress or Contact Form 7 releases need checking, or a support request comes in.
 
