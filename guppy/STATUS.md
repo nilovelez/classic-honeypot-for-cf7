@@ -2,13 +2,17 @@
 
 GPL fork of Honeypot for Contact Form 7 2.1.1 (Nocean), renamed Classic Honeypot for CF7 and free of ads. Milestones 1 to 5 are finished and merged into `main`. Milestone 5 set up the development environment (Playground with a blueprint, a Studio site linked to the repo and reachable from the local network, MCP Adapter connected to Claude Code), which will serve as the basis for a public skill. Local folder and GitHub repo renamed to the slug `classic-honeypot-for-cf7`.
 
-**Published** on WordPress.org: https://wordpress.org/plugins/classic-honeypot-for-cf7/ (version 1.0.2, tested with WordPress 7.1.4 and Contact Form 7 6.2.4.1). Also released on GitHub. The SVN working copy is at `D:\repos-svn\classic-honeypot-for-cf7`; Nilo makes the SVN commits with TortoiseSVN, or asks Claude to commit (the command-line `svn` uses the cached credentials).
+**Published** on WordPress.org: https://wordpress.org/plugins/classic-honeypot-for-cf7/ (version 1.0.2, tested with WordPress 7.1.4 and Contact Form 7 6.2.4.1). Also released on GitHub. The SVN working copy is at `~/repos-svn/classic-honeypot-for-cf7`; Nilo makes the SVN commits, or asks Claude to commit with the command-line `svn`.
+
+**Environment:** since 2026-11-04 the project lives on bender (Mac mini M1, macOS), in `~/repos/classic-honeypot-for-cf7`. Playground works as before. The Windows Studio site and its MCP Adapter connection were not migrated: there is no Studio site on bender yet, so Plugin Check and the MCP Adapter need one to be created first.
 
 **Status:** inactive. No work in progress; reopen for maintenance when WordPress or Contact Form 7 releases need checking, or a support request comes in.
 
 **Next step:** maintenance and support. For each new version: bump the version, `composer lint`, Plugin Check on the extracted zip, merge into `main`, GitHub release with the zip, then copy the `git archive` zip into SVN `trunk/`, `svn copy` it to `tags/<version>/` and give Nilo the commit message.
 
 ## Log
+
+- 2026-11-04: Moved to bender (Mac mini M1): repo cloned again, Claude Code memory copied, `composer install` and `composer lint` OK, fresh SVN checkout at `~/repos-svn/classic-honeypot-for-cf7` (r3784217, tags 1.0.1 and 1.0.2). The pending Windows-only check of the Studio UAC prompt was dropped. No Studio site or MCP Adapter on bender yet.
 
 - 2026-10-30: Maintenance task closed. Status set to inactive. Everything committed and pushed; lessons logged in `wp-agentic-workflow/docs/lessons-learned.md`. The Studio site is stopped, updated to WordPress 7.1.4 and Contact Form 7 6.2.4.1.
 
