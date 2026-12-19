@@ -35,7 +35,7 @@ The two plugins register the same form tag, so they cannot run at the same time.
 ## Requirements
 
 - WordPress 6.5 or later
-- PHP 7.4 or later
+- PHP 8.2 or later
 - Contact Form 7 6.0 or later
 
 ## Installation
@@ -61,7 +61,7 @@ On Windows, use `--mount-dir . /wordpress/wp-content/plugins/classic-honeypot-fo
 The release zip is built with `git archive` from the repository root:
 
 ```sh
-git archive --format=zip --prefix=classic-honeypot-for-cf7/ -o classic-honeypot-for-cf7-1.0.2.zip HEAD
+git archive --format=zip --prefix=classic-honeypot-for-cf7/ -o classic-honeypot-for-cf7-1.0.3.zip HEAD
 ```
 
 - `--prefix` puts the files inside a `classic-honeypot-for-cf7/` folder, as WordPress expects when uploading a plugin zip. The zip file name includes the version, but the folder inside does not.
